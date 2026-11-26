@@ -1,6 +1,6 @@
 import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import EmailIcon from '@mui/icons-material/Email';
 import '../assets/styles/Main.scss';
 
 function Main() {
@@ -13,15 +13,16 @@ function Main() {
         </div>
         <div className="content">
           <div className="social_icons">
-            <a href="https://github.com/yujisatojr" target="_blank" rel="noreferrer"><GitHubIcon/></a>
-            <a href="https://www.linkedin.com/in/yujisato/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
+            <a href="https://github.com/HilmiAfifi24" target="_blank" rel="noreferrer"><GitHubIcon/></a>
+            <a href="mailto:hilmiafifi65@gmail.com"><EmailIcon/></a>
           </div>
-          <h1>Yuji Sato</h1>
-          <p>Full Stack Engineer</p>
+          <h1>Mohammad Hilmi Afifi</h1>
+          <p>Full Stack Developer | ASP.NET Core · Laravel · React · TypeScript</p>
+          <p className="hero-contact">Keputih, Surabaya · +62 823-3612-9185</p>
 
           <div className="mobile_social_icons">
-            <a href="https://github.com/yujisatojr" target="_blank" rel="noreferrer"><GitHubIcon/></a>
-            <a href="https://www.linkedin.com/in/yujisato/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
+            <a href="https://github.com/HilmiAfifi24" target="_blank" rel="noreferrer"><GitHubIcon/></a>
+            <a href="mailto:hilmiafifi65@gmail.com"><EmailIcon/></a>
           </div>
         </div>
       </div>

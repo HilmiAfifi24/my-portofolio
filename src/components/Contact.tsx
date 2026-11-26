@@ -53,8 +53,8 @@ function Contact() {
     <div id="contact">
       <div className="items-container">
         <div className="contact_wrapper">
-          <h1>Contact Me</h1>
-          <p>Got a project waiting to be realized? Let's collaborate and make it happen!</p>
+          <h1>Kontak</h1>
+          <p>Terbuka untuk peluang full-time maupun proyek. Hubungi saya di hilmiafifi65@gmail.com atau +62 823-3612-9185.</p>
           <Box
             ref={form}
             component="form"
@@ -66,33 +66,33 @@ function Contact() {
               <TextField
                 required
                 id="outlined-required"
-                label="Your Name"
-                placeholder="What's your name?"
+                label="Nama"
+                placeholder="Siapa nama Anda?"
                 value={name}
                 onChange={(e) => {
                   setName(e.target.value);
                 }}
                 error={nameError}
-                helperText={nameError ? "Please enter your name" : ""}
+                helperText={nameError ? "Mohon masukkan nama Anda" : ""}
               />
               <TextField
                 required
                 id="outlined-required"
-                label="Email / Phone"
-                placeholder="How can I reach you?"
+                label="Email / Telepon"
+                placeholder="Bagaimana saya bisa menghubungi Anda?"
                 value={email}
                 onChange={(e) => {
                   setEmail(e.target.value);
                 }}
                 error={emailError}
-                helperText={emailError ? "Please enter your email or phone number" : ""}
+                helperText={emailError ? "Mohon masukkan email atau nomor telepon" : ""}
               />
             </div>
             <TextField
               required
               id="outlined-multiline-static"
-              label="Message"
-              placeholder="Send me any inquiries or questions"
+              label="Pesan"
+              placeholder="Kirim pertanyaan atau tawaran kerja sama"
               multiline
               rows={10}
               className="body-form"
@@ -101,10 +101,10 @@ function Contact() {
                 setMessage(e.target.value);
               }}
               error={messageError}
-              helperText={messageError ? "Please enter the message" : ""}
+              helperText={messageError ? "Mohon masukkan pesan" : ""}
             />
             <Button variant="contained" endIcon={<SendIcon />} onClick={sendEmail}>
-              Send
+              Kirim
             </Button>
           </Box>
         </div>
