@@ -2,6 +2,7 @@ import React from "react";
 import mock01 from '../assets/images/mock01.png';
 import mock02 from '../assets/images/mock02.png';
 import mock03 from '../assets/images/mock03.png';
+import mock11 from '../assets/images/mock11.jpg';
 import '../assets/styles/Project.scss';
 
 function Project() {
@@ -37,6 +38,16 @@ function Project() {
               •       Membangun sistem Point of Sale terintegrasi untuk bisnis retail & F&B multi-outlet, mencakup transaksi kasir (sesi, void, cetak struk, storefront publik) dan kontrol persediaan terpusat (stock opname, transfer antar-cabang, konsinyasi).<br/>
               •       Mengimplementasikan keamanan otentikasi JWT dan RBAC untuk 6 peran pengguna (Owner, Admin, Kepala Cabang, Kasir, Gudang, Keuangan) serta pembatasan akses berbasis lokasi outlet.<br/>
               •       Memproduksi pembaruan stok real-time via SignalR, Outbox Pattern, dan background jobs dengan monitoring queue untuk menjamin konsistensi laporan keuangan dan operasional.
+                </p>
+            </div>
+            <div className="project">
+                <img src={mock11} className="zoom" alt="thumbnail" width="100%"/>
+                <h2>MCB — Multi-Client Business Operations Platform</h2>
+                <h4>Laravel · MySQL · React · Vite</h4>
+                <p>
+              •       Membangun sistem operasional bisnis terintegrasi untuk mengelola procurement, sales order, inventory receiving, pickup, delivery, invoice, serta dokumen komersial secara end-to-end.<br/>
+              •       Mengimplementasikan workflow multi-client dengan isolasi data per workspace, partial receiving/pickup, versioning PO, snapshot harga, kontrol dokumen, dan otomatisasi pengiriman PO ke supplier melalui email.<br/>
+              •       Mengembangkan modul keuangan AP/AR, profit & loss, integrasi kurs BCA/Bank Indonesia, dashboard analitik, ekspor laporan PDF, autentikasi Sanctum, role-based access, dan database backup.
                 </p>
             </div>
         </div>
